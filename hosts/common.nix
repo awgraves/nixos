@@ -145,10 +145,21 @@
     git
     helix
     xwayland-satellite
+
+    #documentation
+    man-pages
+    man-pages-posix
+    linux-manual
+    glibcInfo
   ];
 
   # set helix as default editor
   environment.variables.EDITOR = "hx";
+
+  documentation = {
+    dev.enable = true;
+    #   man.cache.enable = true;
+  };
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
