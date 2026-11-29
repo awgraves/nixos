@@ -101,6 +101,14 @@ in
         auto-format = true;
         formatter.command = "${pkgs.nixfmt}/bin/nixfmt";
       }
+      {
+        name = "devicetree";
+        auto-format = true;
+      }
+      {
+        name = "yaml";
+        auto-format = true;
+      }
     ];
   };
 
