@@ -321,7 +321,7 @@ animations {
 // Find more information on the wiki:
 // https://niri-wm.github.io/niri/Configuration:-Window-Rules
 window-rule {
-   opacity 0.97
+   opacity 1.0
 }
 
 window-rule {
@@ -336,6 +336,7 @@ window-rule {
     // since this is the default config, and we want no false positives.
     // You can get away with just app-id="wezterm" if you want.
     match app-id="ghostty"
+    opacity 0.97
     default-column-width { proportion 0.5; }
 }
 
@@ -347,7 +348,6 @@ window-rule {
 window-rule {
     match app-id="steam"
     open-fullscreen true
-    opacity 1.0
 }
 
 
