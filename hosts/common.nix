@@ -83,7 +83,6 @@
     ]; # Enable ‘sudo’ for the user.
   };
 
-  # programs.firefox.enable = true;
   programs.niri = {
     enable = true;
   };
